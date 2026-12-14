@@ -1,0 +1,68 @@
+// Example of Single dimensional array
+import java.util.Scanner;
+
+class Prg1 {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.print("Enter No : ");
+        int no = sc.nextInt();
+        
+        int arr[] = new int[no];
+        for(int i = 0; i < no; i++) {
+            System.out.print("Enter element in " + i + " : ");
+            arr[i] = sc.nextInt();
+        }
+        
+        for(int i = 0; i < no; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+                                                       //three dimensional array ś
+import java.util.Scanner;
+
+public class Prg1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.print("Enter No : ");
+        int no = sc.nextInt();
+        int a = 1;
+        int arr[][][] = new int[no][no][no];
+        
+        for (int m = 0; m < no; m++) { // Matrix
+            System.out.println("Matrix : " + m);
+            for (int i = 0; i < no; i++) { // Row
+                for (int j = 0; j < no; j++) { // Col
+                    arr[m][i][j] = a++;
+                    System.out.print(arr[m][i][j] + " ");
+                }
+                System.out.println();
+            }
+            System.out.println("\n");
+        }
+        
+        sc.close();
+    }
+}
+
+                                                         ///single to two dimension array
+
+
+class Prg1 {
+    public static void main(String args[]) {
+        int d1[] = {101, 102, 103, 104, 105, 106, 107, 108, 109, 110};
+        int d2[] = {101, 102, 103, 104, 105};
+        int d3[] = {101, 102, 103};
+     
+ int twodim[][] = {d1, d2, d3};
+
+        for (int i = 0; i < twodim.length; i++) {
+            for (int j = 0; j < twodim[i].length; j++) {
+                System.out.print(twodim[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}

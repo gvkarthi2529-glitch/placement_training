@@ -1,0 +1,24 @@
+// Example of Single dimensional array
+import java.util.Scanner;
+
+class Prg1 {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.print("Enter No : ");
+        int no = sc.nextInt();
+        
+        int arr[] = new int[no];
+        
+        // Loop 1: Taking input from the user
+        for(int i = 0; i < no; i++) {
+            System.out.print("Enter element in " + i + " : ");
+            arr[i] = sc.nextInt();
+        }
+        
+        // Loop 2: Printing the array elements
+        for(int i = 0; i < no; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}

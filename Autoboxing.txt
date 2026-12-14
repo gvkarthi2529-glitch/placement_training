@@ -1,0 +1,42 @@
+public class Main {
+    public static void main(String args[]) // args is an array object
+    {
+        System.out.println("Auto boxing : ");
+        int i = 20; // Primitive type
+        Integer i1 = new Integer(i); // Assigning into object
+        System.out.println(i1);
+
+        float f = 12.50f;
+        Float f1 = new Float(f);
+        System.out.println(f1);
+
+        char c = 'N';
+        Character c1 = new Character(c);
+        System.out.println(c1);
+    }
+}
+  
+
+
+
+
+
+auto  unboxing
+
+public class AutoUnboxingDemo {
+    public static void main(String args[]) // args is an array object
+    {
+        System.out.println("Auto Unboxing : ");
+        Integer i1 = new Integer(15); // Wrapper class object
+        int i = i1; // Primitive type (unboxes Integer to int)
+        System.out.println(i);
+
+        Float f1 = new Float(12.50f);
+        float f = f1; // (unboxes Float to float)
+        System.out.println(f);
+
+        Character c1 = new Character('N');
+        char c = c1; // (unboxes Character to char)
+        System.out.println(c);
+    }
+}

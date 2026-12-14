@@ -1,0 +1,51 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+ArrayList<Integer> lst=new ArrayList<>();
+System.out.print("Enter No : ");
+int no=sc.nextInt();
+for(int i=1;i<=no;i++)
+{
+System.out.print("Enter Elements " + i + " : ");
+lst.add( sc.nextInt());
+}
+for(Object o:lst)
+  System.out.println(o.toString());
+} }
+
+
+
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+public class Main {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Integer> lst = new ArrayList<>();
+        System.out.print("Enter No : ");
+        int no = sc.nextInt();
+        for (int i = 1; i <= no; i++) {
+            System.out.print("Enter Elements " + i + " : ");
+            lst.add(sc.nextInt());
+        }
+        ArrayList<String> lst1 = new ArrayList<>();
+        System.out.print("Enter No : ");
+        no = sc.nextInt(); 
+        for (int i = 1; i <= no; i++) {
+            System.out.print("Enter Elements " + i + " : ");
+            lst1.add(sc.next());
+        }
+        List<Object> obj = new ArrayList<>();
+        obj.add(lst);
+        obj.add(lst1);
+        for (Object o : obj) {          System.out.println(o.toString());
+        }
+        sc.close();
+    }
+}
+
