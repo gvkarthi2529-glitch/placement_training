@@ -35,7 +35,7 @@ public class Main {
         }
         ArrayList<String> lst1 = new ArrayList<>();
         System.out.print("Enter No : ");
-        no = sc.nextInt(); 
+        no = sc.nextInt();
         for (int i = 1; i <= no; i++) {
             System.out.print("Enter Elements " + i + " : ");
             lst1.add(sc.next());
@@ -49,3 +49,169 @@ public class Main {
     }
 }
 
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+class Solution {
+    public int[] intersection(int[] nums1, int[] nums2) {
+        Set<Integer> set1 = new HashSet<>();
+        for (int num : nums1) {
+            set1.add(num);
+        }
+        List<Integer> resultList = new ArrayList<>();
+        for (int num : nums2) {
+            if (set1.contains(num)) {
+                resultList.add(num);
+                set1.remove(num);
+            }
+        }
+        int[] result = new int[resultList.size()];
+        for (int i = 0; i < resultList.size(); i++) {
+            result[i] = resultList.get(i);
+        }
+        return result;
+    }
+}
+
+import java.util.HashSet;
+import java.util.Set;
+
+class Solution {
+    public int longestConsecutive(int[] nums) {
+       HashSet<Integer> set=new HashSet<>();
+for(int num:nums)
+  set.add(num);
+
+int lst=0;
+for(int num:set)
+{
+  if(!set.contains(num-1))
+  {
+    int cnt=1;
+    int cur=num;
+    while(set.contains(cur+1))
+    {
+      cur++; cnt++;
+    }
+    lst=Math.max(lst,cnt);
+  }
+}
+return lst;
+}
+}
+
+
+
+
+import java.util.ArrayList;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+ArrayList<String> lst=new ArrayList<>();
+lst.add("AA");
+lst.add("BB");
+lst.add("CC");
+lst.add("DD");
+String[] arr = new String[lst.size()];
+lst.toArray(arr);
+String[] s={"CC","BB","AA","DD","EE"};
+for(String a:arr)
+System.out.println("Name : " +a );
+}
+}
+
+
+
+import java.util.HashMap;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+// HashMap<Key,Value>
+HashMap<Integer,String> stu=new HashMap<>();
+stu.put(4001,"ARULNEETHI");
+stu.put(4002,"AGHIL SIVASAMY");
+stu.put(4004,"ASHWIN");
+stu.put(4005,"BAVATHARSHINI");
+stu.put(4006,"BHARATHISHANMUGAM");
+System.out.println("Student Details : " +stu );
+System.out.println("Student Keys : " +stu.keySet() );
+System.out.println("Student Values : " +stu.values() );
+System.out.println("Contains Reg No : " +stu.containsKey(4004) );
+}
+}
+
+import java.util.HashMap;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+// HashMap<Key,Value>
+HashMap<Integer,String> stu=new HashMap<>();
+stu.put(4001,"ARULNEETHI");
+stu.put(4002,"AGHIL SIVASAMY");
+stu.put(4004,"ASHWIN");
+stu.put(4005,"BAVATHARSHINI");
+stu.put(4006,"BHARATHISHANMUGAM");
+System.out.println("Student Details : " +stu );
+System.out.println("Student Keys : " +stu.keySet() );
+System.out.println("Student Values : " +stu.values() );
+System.out.println("Contains Reg No : " +stu.containsKey(4004) );
+}
+}
+
+
+
+import java.util.LinkedList;
+import java.util.List;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+
+LinkedList<String> stu=new LinkedList<>();
+stu.add("VIDHYA VARSINI A");
+stu.add("VIDUL S");
+stu.add("VISHNU KARTHIKEYAN G");
+stu.add("VISITHRA R");
+stu.add("RAHUL D L");
+System.out.println("All List : " +stu );
+stu.addFirst("VENUS J");
+stu.addLast("KAMALINI V");
+System.out.println("All List : " +stu );
+}
+}
+
+
+
+import java.util.LinkedHashSet;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet<String> students = new LinkedHashSet<>();
+        students.add("Arun");
+        students.add("Divya");
+        students.add("Karthik");
+        students.add("Arun");
+        System.out.println("Students List: " + students);
+        System.out.println("Contains Divya? " + students.contains("Divya"));
+        students.remove("Divya");
+
+        System.out.println("Updated List: " + students);
+    }
+}
+
+
+
+
+https://github.com/VijayaMithun/NGP-Dec-2026
